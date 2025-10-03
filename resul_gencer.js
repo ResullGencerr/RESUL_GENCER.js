@@ -27,7 +27,7 @@
       }
     },
 
-    // localStorage'tan veriyi oku
+    // localStorage tan veriyi oku
     readLocal(key) {
       return JSON.parse(localStorage.getItem(key));
     },
@@ -37,7 +37,7 @@
       localStorage.setItem(key, JSON.stringify(value));
     },
 
-    // Ürünleri önce localStorage’dan getir yoksa API den çekip localStorage a yaz
+    // Ürünleri önce localStorage dan getir yoksa API den çekip localStorage a yaz
     async fetchProducts() {
       const localProducts = this.readLocal(PRODUCTS_KEY);
       if (localProducts) return localProducts;
@@ -53,13 +53,13 @@
       return document.querySelector(CONTAINER_SELECTOR);
     },
 
-    // LocalStorage'dan favorileri oku
+    // localStorage dan favorileri oku
     getFavorites() {
       const localFavorites = this.readLocal(FAVORITES_KEY);
       return Array.isArray(localFavorites) ? localFavorites.map(Number) : [];
     },
 
-    // LocalStorage'a favorileri yaz
+    // localStorage a favorileri yaz
     setFavorites(favorites) {
       this.writeLocal(FAVORITES_KEY, favorites);
     },
