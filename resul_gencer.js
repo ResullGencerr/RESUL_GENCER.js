@@ -15,7 +15,7 @@
       return path || layout;
     },
 
-    // Fontunu ekleme
+    // Font ekleme
     injectFont() {
       if (!document.querySelector("link[data-carousel-font]")) {
         const link = document.createElement("link");
